@@ -1,0 +1,479 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		E81111112A000001 /* IPAToolApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81111102A000001 /* IPAToolApp.swift */; };
+		E81111132A000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81111122A000002 /* ContentView.swift */; };
+		E81111152A000003 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E81111142A000003 /* Assets.xcassets */; };
+		E81111172A000004 /* AccountManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81111162A000004 /* AccountManager.swift */; };
+		E81111192A000005 /* AppStoreAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81111182A000005 /* AppStoreAPI.swift */; };
+		E8111121A000006 /* IPADownloader.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81111202A000006 /* IPADownloader.swift */; };
+		E81111232A000007 /* AppInstaller.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81111222A000007 /* AppInstaller.swift */; };
+		E81111252A000008 /* AppleAccount.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81111242A000008 /* AppleAccount.swift */; };
+		E81111272A000009 /* AppInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81111262A000009 /* AppInfo.swift */; };
+		E81111292A00000A /* AccountsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81111282A00000A /* AccountsView.swift */; };
+		E8111131A00000B /* SearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81111302A00000B /* SearchView.swift */; };
+		E81111332A00000C /* DownloadsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81111322A00000C /* DownloadsView.swift */; };
+		E81111352A00000D /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81111342A00000D /* SettingsView.swift */; };
+		E81111372A00000E /* KeychainHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81111362A00000E /* KeychainHelper.swift */; };
+		E81111392A00000F /* NetworkManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81111382A00000F /* NetworkManager.swift */; };
+		E81111412A000010 /* Cookie.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81111402A000010 /* Cookie.swift */; };
+		E81111432A000011 /* DeviceIdentifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81111422A000011 /* DeviceIdentifier.swift */; };
+		E81111492A000014 /* SecurityManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81111482A000014 /* SecurityManager.swift */; };
+		E81111512A000015 /* SecureLogger.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81111502A000015 /* SecureLogger.swift */; };
+		E81111532A000016 /* CustomDownloadView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81111522A000016 /* CustomDownloadView.swift */; };
+		E81111552A000017 /* LibimobiledeviceManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81111542A000017 /* LibimobiledeviceManager.swift */; };
+		E81111572A000018 /* Tools in Resources */ = {isa = PBXBuildFile; fileRef = E81111562A000018 /* Tools */; };
+		E81111592A000019 /* DeviceToolsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81111582A000019 /* DeviceToolsView.swift */; };
+		E8111161A000001A /* AppIconFetcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81111602A00001A /* AppIconFetcher.swift */; };
+		E81111632A00001B /* IPASigner.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81111622A00001B /* IPASigner.swift */; };
+		E81111652A00001C /* IPASigningView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81111642A00001C /* IPASigningView.swift */; };
+		E81111672A00001D /* DeveloperModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81111662A00001D /* DeveloperModels.swift */; };
+		E81111692A00001E /* AppleDeveloperAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81111682A00001E /* AppleDeveloperAPI.swift */; };
+		E8111171A00001F /* FreeCertificateManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81111702A00001F /* FreeCertificateManager.swift */; };
+		E81111732A000020 /* FreeCertificateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E81111722A000020 /* FreeCertificateView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		E8111110A0000000 /* IPATool.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = IPATool.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E81111102A000001 /* IPAToolApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IPAToolApp.swift; sourceTree = "<group>"; };
+		E81111122A000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		E81111142A000003 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		E81111162A000004 /* AccountManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountManager.swift; sourceTree = "<group>"; };
+		E81111182A000005 /* AppStoreAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStoreAPI.swift; sourceTree = "<group>"; };
+		E81111202A000006 /* IPADownloader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IPADownloader.swift; sourceTree = "<group>"; };
+		E81111222A000007 /* AppInstaller.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppInstaller.swift; sourceTree = "<group>"; };
+		E81111242A000008 /* AppleAccount.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppleAccount.swift; sourceTree = "<group>"; };
+		E81111262A000009 /* AppInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppInfo.swift; sourceTree = "<group>"; };
+		E81111282A00000A /* AccountsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountsView.swift; sourceTree = "<group>"; };
+		E81111302A00000B /* SearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchView.swift; sourceTree = "<group>"; };
+		E81111322A00000C /* DownloadsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DownloadsView.swift; sourceTree = "<group>"; };
+		E81111342A00000D /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		E81111362A00000E /* KeychainHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainHelper.swift; sourceTree = "<group>"; };
+		E81111382A00000F /* NetworkManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkManager.swift; sourceTree = "<group>"; };
+		E81111402A000010 /* Cookie.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Cookie.swift; sourceTree = "<group>"; };
+		E8111141A0000011 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		E81111422A000011 /* DeviceIdentifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceIdentifier.swift; sourceTree = "<group>"; };
+		E81111482A000014 /* SecurityManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecurityManager.swift; sourceTree = "<group>"; };
+		E81111502A000015 /* SecureLogger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecureLogger.swift; sourceTree = "<group>"; };
+		E81111522A000016 /* CustomDownloadView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomDownloadView.swift; sourceTree = "<group>"; };
+		E81111542A000017 /* LibimobiledeviceManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibimobiledeviceManager.swift; sourceTree = "<group>"; };
+		E81111562A000018 /* Tools */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Tools; sourceTree = "<group>"; };
+		E81111582A000019 /* DeviceToolsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceToolsView.swift; sourceTree = "<group>"; };
+		E81111602A00001A /* AppIconFetcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppIconFetcher.swift; sourceTree = "<group>"; };
+		E81111622A00001B /* IPASigner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IPASigner.swift; sourceTree = "<group>"; };
+		E81111642A00001C /* IPASigningView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IPASigningView.swift; sourceTree = "<group>"; };
+		E81111662A00001D /* DeveloperModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeveloperModels.swift; sourceTree = "<group>"; };
+		E81111682A00001E /* AppleDeveloperAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppleDeveloperAPI.swift; sourceTree = "<group>"; };
+		E81111702A00001F /* FreeCertificateManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FreeCertificateManager.swift; sourceTree = "<group>"; };
+		E81111722A000020 /* FreeCertificateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FreeCertificateView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E81111082A000000 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		E81111002A000000 = {
+			isa = PBXGroup;
+			children = (
+				E8111101A0000000 /* IPATool */,
+				E8111110A0000000 /* IPATool.app */,
+			);
+			sourceTree = "<group>";
+		};
+		E8111101A0000000 /* IPATool */ = {
+			isa = PBXGroup;
+			children = (
+				E81111102A000001 /* IPAToolApp.swift */,
+				E81111122A000002 /* ContentView.swift */,
+				E81111142A000003 /* Assets.xcassets */,
+				E8111141A0000011 /* Info.plist */,
+				E8111102A0000000 /* Models */,
+				E8111103A0000000 /* Views */,
+				E8111104A0000000 /* Services */,
+				E8111105A0000000 /* Utilities */,
+				E81111562A000018 /* Tools */,
+			);
+			path = IPATool;
+			sourceTree = "<group>";
+		};
+		E8111102A0000000 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				E81111242A000008 /* AppleAccount.swift */,
+				E81111262A000009 /* AppInfo.swift */,
+				E81111402A000010 /* Cookie.swift */,
+				E81111662A00001D /* DeveloperModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		E8111103A0000000 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				E81111282A00000A /* AccountsView.swift */,
+				E81111302A00000B /* SearchView.swift */,
+				E81111322A00000C /* DownloadsView.swift */,
+				E81111342A00000D /* SettingsView.swift */,
+				E81111522A000016 /* CustomDownloadView.swift */,
+				E81111582A000019 /* DeviceToolsView.swift */,
+				E81111642A00001C /* IPASigningView.swift */,
+				E81111722A000020 /* FreeCertificateView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		E8111104A0000000 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				E81111162A000004 /* AccountManager.swift */,
+				E81111182A000005 /* AppStoreAPI.swift */,
+				E81111202A000006 /* IPADownloader.swift */,
+				E81111222A000007 /* AppInstaller.swift */,
+				E81111482A000014 /* SecurityManager.swift */,
+				E81111542A000017 /* LibimobiledeviceManager.swift */,
+				E81111602A00001A /* AppIconFetcher.swift */,
+				E81111622A00001B /* IPASigner.swift */,
+				E81111682A00001E /* AppleDeveloperAPI.swift */,
+				E81111702A00001F /* FreeCertificateManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		E8111105A0000000 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				E81111362A00000E /* KeychainHelper.swift */,
+				E81111382A00000F /* NetworkManager.swift */,
+				E81111422A000011 /* DeviceIdentifier.swift */,
+				E81111502A000015 /* SecureLogger.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E81111062A000000 /* IPATool */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E81111072A000000 /* Build configuration list for PBXNativeTarget "IPATool" */;
+			buildPhases = (
+				E81111052A000000 /* Sources */,
+				E81111082A000000 /* Frameworks */,
+				E81111092A000000 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = IPATool;
+			productName = IPATool;
+			productReference = E8111110A0000000 /* IPATool.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E81111012A000000 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					E81111062A000000 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = E81111042A000000 /* Build configuration list for PBXProject "IPATool" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = E81111002A000000;
+			productRefGroup = E81111002A000000;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E81111062A000000 /* IPATool */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+	E81111092A000000 /* Resources */ = {
+		isa = PBXResourcesBuildPhase;
+		buildActionMask = 2147483647;
+		files = (
+			E81111152A000003 /* Assets.xcassets in Resources */,
+			E81111572A000018 /* Tools in Resources */,
+		);
+		runOnlyForDeploymentPostprocessing = 0;
+	};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E81111052A000000 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E81111112A000001 /* IPAToolApp.swift in Sources */,
+				E81111132A000002 /* ContentView.swift in Sources */,
+				E81111172A000004 /* AccountManager.swift in Sources */,
+				E81111192A000005 /* AppStoreAPI.swift in Sources */,
+				E8111121A000006 /* IPADownloader.swift in Sources */,
+				E81111232A000007 /* AppInstaller.swift in Sources */,
+				E81111252A000008 /* AppleAccount.swift in Sources */,
+				E81111272A000009 /* AppInfo.swift in Sources */,
+				E81111292A00000A /* AccountsView.swift in Sources */,
+				E8111131A00000B /* SearchView.swift in Sources */,
+				E81111332A00000C /* DownloadsView.swift in Sources */,
+				E81111352A00000D /* SettingsView.swift in Sources */,
+				E81111372A00000E /* KeychainHelper.swift in Sources */,
+				E81111392A00000F /* NetworkManager.swift in Sources */,
+				E81111412A000010 /* Cookie.swift in Sources */,
+				E81111432A000011 /* DeviceIdentifier.swift in Sources */,
+				E81111492A000014 /* SecurityManager.swift in Sources */,
+				E81111512A000015 /* SecureLogger.swift in Sources */,
+				E81111532A000016 /* CustomDownloadView.swift in Sources */,
+				E81111552A000017 /* LibimobiledeviceManager.swift in Sources */,
+				E81111592A000019 /* DeviceToolsView.swift in Sources */,
+				E8111161A000001A /* AppIconFetcher.swift in Sources */,
+				E81111632A00001B /* IPASigner.swift in Sources */,
+				E81111652A00001C /* IPASigningView.swift in Sources */,
+				E81111672A00001D /* DeveloperModels.swift in Sources */,
+				E81111692A00001E /* AppleDeveloperAPI.swift in Sources */,
+				E8111171A00001F /* FreeCertificateManager.swift in Sources */,
+				E81111732A000020 /* FreeCertificateView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+	/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		E81111022A000000 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		E81111032A000000 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = YES;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = s;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				STRIP_INSTALLED_PRODUCT = YES;
+				STRIP_STYLE = all;
+				STRIP_SWIFT_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		E8111107A0000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = IPATool/IPATool.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = IPATool/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = IPATool;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ipatool.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		E8111107A0000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = IPATool/IPATool.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = IPATool/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = IPATool;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ipatool.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E81111042A000000 /* Build configuration list for PBXProject "IPATool" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E81111022A000000 /* Debug */,
+				E81111032A000000 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E81111072A000000 /* Build configuration list for PBXNativeTarget "IPATool" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E8111107A0000001 /* Debug */,
+				E8111107A0000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E81111012A000000 /* Project object */;
+}
