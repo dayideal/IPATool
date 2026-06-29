@@ -1,0 +1,46 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Xcode user-specific
+*.xcuserstate
+xcuserdata/
+*.xccheckout
+*.xcscmblueprint
+
+# Derived/build products
+DerivedData/
+build/
+*.xcarchive
+*.dSYM
+*.dSYM.zip
+*.dSYM.tar
+*.app
+*.ipa
+
+# SwiftPM
+.build/
+.swiftpm/
+
+# Carthage
+Carthage/Build/
+
+# CocoaPods
+Pods/
+
+# fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# Artifacts
+*.dmg
+
+# Editors
+.idea/
+.vscode/
+
+# Logs
+*.log
